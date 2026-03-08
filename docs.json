@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password from Settings > Security."
+  },
+  {
+    "title": "Change Email",
+    "content": "Users can update their email from the profile settings page."
+  },
+  {
+    "title": "Delete Account",
+    "content": "Users can delete their account permanently from account settings."
+  },
+  {
+    "title": "Contact Support",
+    "content": "Users can contact customer support through the help center."
+  },
+  {
+    "title": "Two Factor Authentication",
+    "content": "Users can enable two factor authentication from security settings."
+  }
+]
