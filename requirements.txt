@@ -1,5 +1,8 @@
 fastapi
 uvicorn
-numpy
 sentence-transformers
-google-generativeai
+faiss-cpu
+transformers
+torch
+huggingface-hub
+python-multipart
